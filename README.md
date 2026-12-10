@@ -1,13 +1,24 @@
-<h1 align="center">I'm Murathan</h1>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/murathanalgir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="murathanalgir" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/murathaan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="murathaan" height="30" width="40" /></a>
-<a href="https://instagram.com/murathanalgir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="murathanalgir" height="30" width="40" /></a>
-</p>
+## Murathan ALGIR
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> </p>
+Full-stack developer in Istanbul, Türkiye.
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/murathanalgir"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="murathanalgir" /></a></p><br><br>
+I build web applications end to end, mostly with TypeScript, Next.js and Node.js, and I care about clean code and a solid backend behind a smooth interface. Currently adding Go to my stack.
+
+**[murathanalgir.tr](https://murathanalgir.tr)** · [LinkedIn](https://www.linkedin.com/in/murathaan/)
+
+### Selected projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **AI Fitness Trainer**<br>[Live](https://ai-fitness-trainer-seven.vercel.app) · [Code](https://github.com/murathanalgir/AI-fitness-trainer) | Asks about your goals in a voice conversation, then generates a personalised workout and diet plan. | Next.js, TypeScript, Google Gemini, Vapi, Convex, Clerk |
+| **tradeJournal**<br>[Live](https://tradingjournal-tau.vercel.app) · [Code](https://github.com/murathanalgir/tradingjournal) | A trading journal for logging trades, tracking the equity curve and keeping strategy rules in one place. English and Turkish. | Next.js, TypeScript, Supabase, Tailwind CSS, Recharts, next-intl |
+
+### Stack
+
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS
+- **Backend:** Node.js, REST APIs, Supabase, Convex, Go (learning)
+- **Tools:** Git, GitHub, Vercel, Clerk, Google Gemini, Vapi
+
+### Contact
+
+Reach me through the contact form at **[murathanalgir.tr](https://murathanalgir.tr)**, where you will also find my work history.
