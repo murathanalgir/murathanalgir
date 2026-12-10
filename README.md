@@ -19,4 +19,6 @@ I build web applications end to end, mostly with TypeScript, Next.js and Node.js
 - **Backend:** Node.js, REST APIs, Supabase, Convex, Go (learning)
 - **Tools:** Git, GitHub, Vercel, Clerk, Google Gemini, Vapi
 
-Work history and more at [murathanalgir.tr](https://murathanalgir.tr).
+### Contact
+
+Reach me through the contact form at **[murathanalgir.tr](https://murathanalgir.tr)**, where you will also find my work history.
